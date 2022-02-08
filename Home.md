@@ -2,7 +2,7 @@
 
 # 📚Documentation
 
-**Note**: La documentation d’Unige est également disponible sur Notion à l’adresse: [https://naolshow.notion.site/Unige-1dc708f13ec246eab713868c9ee2991a](Unige%201dc708f13ec246eab713868c9ee2991a.md)
+**Note**: La documentation d’Unige est également disponible sur Notion à l’adresse: [https://naolshow.notion.site/Unige-1dc708f13ec246eab713868c9ee2991a](https://naolshow.notion.site/Unige-1dc708f13ec246eab713868c9ee2991a)
 
 ## OgeSharp
 
