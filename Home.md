@@ -9,7 +9,9 @@
 OgeSharp est la bibliothèque qui gère l’intéraction avec les services d’[OGE](https://iutdijon.u-bourgogne.fr/oge).
 
 [👤 Connexion et déconnexion](https://github.com/NaolShow/Unige/wiki/%F0%9F%91%A4-Connexion-et-d%C3%A9connexion)
+
 [📅 Emploi du temps](https://github.com/NaolShow/Unige/wiki/%F0%9F%93%85-Emploi-du-temps)
+
 [📒 Notes](https://github.com/NaolShow/Unige/wiki/%F0%9F%93%92-Notes)
 
 # 🕯️Fonctionnalités à venir
