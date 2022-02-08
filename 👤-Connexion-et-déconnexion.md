@@ -1,5 +1,3 @@
-# 👤 Connexion et déconnexion
-
 La connexion et la déconnexion à OGE est très simple.
 
 Tout d’abord, vous devez créer une instance d’Oge, puis vous pouvez appeler depuis cette dernière la méthode:
